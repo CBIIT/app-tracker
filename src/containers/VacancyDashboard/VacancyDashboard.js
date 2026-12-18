@@ -86,7 +86,8 @@ const vacancyDashboard = () => {
 
 	useEffect(() => {
 		if (validateRoleForCurrentTenant(OWM_TEAM, currentTenant, tenants)) {
-			setDisabledCreateVacancy(false);
+			//  SSJ-827 Disable create vacancy button for OWM_TEAM role
+			//  setDisabledCreateVacancy(false);
 			(async () => {
 				setIsLoading(true);
 				let dataUrl = DASHBOARD_VACANCIES + currentTenant + '?state=' + tabs.PREFLIGHT
